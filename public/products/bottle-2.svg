@@ -1,0 +1,29 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" rx="48" fill="url(#bg)"/>
+  <ellipse cx="450" cy="900" rx="190" ry="62" fill="#00BFFF" fill-opacity="0.16"/>
+  <g filter="url(#blur)">
+    <ellipse cx="450" cy="290" rx="170" ry="170" fill="#FFFFFF" fill-opacity="0.08"/>
+  </g>
+  <path d="M392 224C392 195 416 171 445 171H455C484 171 508 195 508 224V254C508 269 515 283 527 292C553 312 570 343 570 378V920C570 972 528 1014 476 1014H424C372 1014 330 972 330 920V378C330 343 347 312 373 292C385 283 392 269 392 254V224Z" fill="url(#body)" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+  <path d="M425 171H475V124C475 109 464 97 450 97C436 97 425 109 425 124V171Z" fill="#E2E8F0"/>
+  <path d="M411 304C411 291 421 281 434 281H466C479 281 489 291 489 304V812C489 834 471 852 449 852C427 852 411 834 411 812V304Z" fill="rgba(255,255,255,0.07)"/>
+  <rect x="361" y="404" width="178" height="220" rx="36" fill="rgba(255,255,255,0.06)"/>
+  <path d="M350 453H550" stroke="#A1A1AA" stroke-width="6" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M350 493H550" stroke="#00BFFF" stroke-width="6" stroke-linecap="round" stroke-opacity="0.65"/>
+  <text x="450" y="560" text-anchor="middle" fill="white" font-size="56" font-weight="800" letter-spacing="8">AH</text>
+  <text x="450" y="623" text-anchor="middle" fill="#A1A1AA" font-size="24" font-weight="600" letter-spacing="6">TITANFLOW</text>
+  <defs>
+    <linearGradient id="bg" x1="96" y1="89" x2="807" y2="1110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090909"/>
+      <stop offset="1" stop-color="#111111"/>
+    </linearGradient>
+    <linearGradient id="body" x1="450" y1="171" x2="450" y2="1014" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC" stop-opacity="0.95"/>
+      <stop offset="0.48" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <filter id="blur" x="120" y="-30" width="660" height="660" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+  </defs>
+</svg>
